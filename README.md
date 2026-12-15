@@ -28,13 +28,6 @@ The benchmark contains 200 image pairs and 1,000 questions across four edit cate
 - `results/` — Predictions, executed notebooks, metrics and plots.
 - `reference/` — Reference experimental outputs.
 
-## Installation
-
-```bash
-pip install -r requirements.txt
-pip install jupyter
-```
-
 A CUDA-enabled GPU is required for model inference.
 
 ## Reproducing the Experiments
@@ -48,8 +41,6 @@ Run the notebooks in order:
 3. `02_Evaluation.ipynb`
 4. `03_Results_Analysis.ipynb`
 5. `04_Supplementary_Analysis.ipynb`
-
-To reproduce the evaluation results without GPU inference, run notebooks 02–04 using the saved predictions. Keep `USE_REFERENCE = False`.
 
 ## Results
 
