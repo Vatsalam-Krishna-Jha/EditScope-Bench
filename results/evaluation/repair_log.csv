@@ -1,0 +1,507 @@
+model,question_id,mode,raw,original,edited,decision,status
+3B,A:pair_0368_q4,joint_instruction,"```json
+{
+  ""original"": false,
+  ""edited"": true
+}
+```",no,yes,,recovered
+3B,A:pair_0187_q3,joint_instruction,"```json
+{
+  ""original"": true,
+  ""edited"": false
+}
+```",yes,no,,recovered
+3B,A:pair_0376_q1,joint_instruction,"```json
+{
+  ""original"": false,
+  ""edited"": true
+}
+```",no,yes,,recovered
+3B,A:pair_0449_q2,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""basket of fruit""
+}
+```",,basket of fruit,,partial_or_invalid
+3B,A:pair_0070_q4,joint_instruction,"```json
+{
+  ""original"": false,
+  ""edited"": true
+}
+```",no,yes,,recovered
+3B,A:pair_0070_q5,joint_instruction,"```json
+{
+  ""original"": true,
+  ""edited"": false
+}
+```",yes,no,,recovered
+3B,A:pair_0130_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""rat""
+}
+```",,rat,,partial_or_invalid
+3B,A:pair_0287_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""cyclist""
+}
+```",,cyclist,,partial_or_invalid
+3B,A:removal_0345_q5,joint,"```json
+{
+  ""original"": true,
+  ""edited"": false
+}
+```",yes,no,,recovered
+3B,A:removal_00490_q3,joint_instruction,"```json
+{
+  ""original"": true,
+  ""edited"": false
+}
+```",yes,no,,recovered
+3B,A:removal_00498_q3,joint_instruction,"```json
+{
+  ""original"": true,
+  ""edited"": false
+}
+```",yes,no,,recovered
+3B,A:removal_00498_q5,joint_instruction,"```json
+{
+  ""original"": true,
+  ""edited"": false
+}
+```",yes,no,,recovered
+3B,A:pair_0145_q5,joint_instruction,"```json
+{
+  ""original"": true,
+  ""edited"": false
+}
+```",yes,no,,recovered
+3B,A:removal_00182_q5,joint_instruction,"```json
+{
+  ""original"": true,
+  ""edited"": false
+}
+```",yes,no,,recovered
+3B,A:removal_0080_q5,joint_instruction,"```json
+{
+  ""original"": true,
+  ""edited"": false
+}
+```",yes,no,,recovered
+3B,A:removal_00585_q2,joint,"```json
+{
+  ""original"": ""$30"",
+  ""edited"": """"
+}
+```",$30,,,partial_or_invalid
+3B,A:removal_00585_q2,joint_instruction,"```json
+{
+  ""original"": ""$30"",
+  ""edited"": """"
+}
+```",$30,,,partial_or_invalid
+3B,A:removal_00585_q2,aware,"```json
+{
+  ""should_change"": true,
+  ""original"": ""$30"",
+  ""edited"": """"
+}
+```",$30,,true,partial_or_invalid
+3B,A:pair_0486_q5,joint_instruction,"```json
+{
+  ""original"": true,
+  ""edited"": false
+}
+```",yes,no,,recovered
+3B,A:pair_0457_q4,joint_instruction,"```json
+{
+  ""original"": false,
+  ""edited"": true
+}
+```",no,yes,,recovered
+3B,A:pair_0112_q1,joint_instruction,"```json
+{
+  ""original"": ""spatula"",
+  ""edited"": """"
+}
+```",spatula,,,partial_or_invalid
+3B,B:mb2_dev_00192_q4,joint_instruction,"```json
+{
+  ""original"": false,
+  ""edited"": true
+}
+```",no,yes,,recovered
+3B,B:mb2_dev_00357_q1,joint_instruction,"```json
+{
+  ""original"": ""vase"",
+  ""edited"": """"
+}
+```",vase,,,partial_or_invalid
+3B,B:mb2_dev_00357_q1,aware,"```json
+{
+  ""should_change"": true,
+  ""original"": ""vase"",
+  ""edited"": """"
+}
+```",vase,,true,partial_or_invalid
+3B,B:mb2_dev_00385_q1,joint_instruction,"```json
+{
+  ""original"": ""Anthony Buck Imag"",
+  ""edited"": """"
+}
+```",Anthony Buck Imag,,,partial_or_invalid
+3B,B:mb2_dev_00385_q1,aware,"```json
+{
+  ""should_change"": true,
+  ""original"": ""Anthony Buck Imag"",
+  ""edited"": """"
+}
+```",Anthony Buck Imag,,true,partial_or_invalid
+3B,B:mb2_test_00188_q1,aware,"```json
+{
+  ""should_change"": true,
+  ""original"": ""fork"",
+  ""edited"": """"
+}
+```",fork,,true,partial_or_invalid
+3B,B:mb2_test_00188_q2,aware,"```json
+{
+  ""should_change"": true,
+  ""original"": ""fork"",
+  ""edited"": """"
+}
+```",fork,,true,partial_or_invalid
+3B,B:mb2_test_00819_q1,joint_instruction,"```json
+{
+  ""original"": ""347"",
+  ""edited"": """"
+}
+```",347,,,partial_or_invalid
+3B,B:mb2_test_00819_q1,aware,"```json
+{
+  ""should_change"": true,
+  ""original"": ""347"",
+  ""edited"": """"
+}
+```",347,,true,partial_or_invalid
+3B,B:mb2_test_00819_q2,joint_instruction,"```json
+{
+  ""original"": ""347"",
+  ""edited"": """"
+}
+```",347,,,partial_or_invalid
+3B,B:mb2_test_00819_q2,aware,"```json
+{
+  ""should_change"": true,
+  ""original"": ""347"",
+  ""edited"": """"
+}
+```",347,,true,partial_or_invalid
+3B,B:mb2_dev_00060_q2,joint,"```json
+{
+  ""original"": ""X"",
+  ""edited"": ""!""
+}
+```",X,,,partial_or_invalid
+3B,B:mb2_dev_00060_q2,joint_instruction,"```json
+{
+  ""original"": ""X"",
+  ""edited"": """"
+}
+```",X,,,partial_or_invalid
+7B,A:pair_0451_q2,joint_instruction,"```json
+{
+  ""original"": [""blue"", ""yellow""],
+  ""edited"": [""orange"", ""orange""]
+}
+```",,,,partial_or_invalid
+7B,A:pair_0436_q1,joint,"```json
+{
+  ""original"": """",
+  ""edited"": ""coffee""
+}
+```",,coffee,,partial_or_invalid
+7B,A:pair_0436_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""coffee""
+}
+```",,coffee,,partial_or_invalid
+7B,A:pair_0436_q2,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""coffee""
+}
+```",,coffee,,partial_or_invalid
+7B,A:pair_0475_q1,joint_instruction,"```json
+{
+  ""original"": [
+    {
+      ""toppings"": [
+        ""sauce"",
+        ""salad""
+      ]
+    }
+  ],
+  ""edited"": [
+    {
+      ""toppings"": [
+        ""sauce"",
+        ""salad""
+      ]
+    }
+  ]
+}
+```",,,,partial_or_invalid
+7B,A:pair_0449_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""basket""
+}
+```",,basket,,partial_or_invalid
+7B,A:pair_0449_q2,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""basket of fruit""
+}
+```",,basket of fruit,,partial_or_invalid
+7B,A:pair_0070_q1,joint,"```json
+{
+  ""original"": """",
+  ""edited"": ""an airplane""
+}
+```",,an airplane,,partial_or_invalid
+7B,A:pair_0070_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""a plane""
+}
+```",,a plane,,partial_or_invalid
+7B,A:pair_0116_q1,joint,"```json
+{
+  ""original"": """",
+  ""edited"": ""red beret""
+}
+```",,red beret,,partial_or_invalid
+7B,A:pair_0116_q2,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""beret""
+}
+```",,beret,,partial_or_invalid
+7B,A:pair_0110_q2,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""party hat""
+}
+```",,party hat,,partial_or_invalid
+7B,A:pair_0110_q2,aware,"```json
+{
+  ""should_change"": true,
+  ""original"": """",
+  ""edited"": ""party hat""
+}
+```",,party hat,true,partial_or_invalid
+7B,A:pair_0006_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""dolphin""
+}
+```",,dolphin,,partial_or_invalid
+7B,A:pair_0065_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""robot tiger""
+}
+```",,robot tiger,,partial_or_invalid
+7B,A:pair_0287_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""cyclist""
+}
+```",,cyclist,,partial_or_invalid
+7B,A:pair_0287_q2,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""A cyclist""
+}
+```",,A cyclist,,partial_or_invalid
+7B,A:pair_0147_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""trees""
+}
+```",,trees,,partial_or_invalid
+7B,A:pair_0160_q1,joint,"```json
+{
+  ""original"": """",
+  ""edited"": ""a cowboy hat""
+}
+```",,a cowboy hat,,partial_or_invalid
+7B,A:pair_0160_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""a hat""
+}
+```",,a hat,,partial_or_invalid
+7B,A:pair_0160_q1,aware,"```json
+{
+  ""should_change"": true,
+  ""original"": """",
+  ""edited"": ""a hat""
+}
+```",,a hat,true,partial_or_invalid
+7B,A:pair_0160_q2,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""hat""
+}
+```",,hat,,partial_or_invalid
+7B,A:pair_0245_q2,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""a big rock""
+}
+```",,a big rock,,partial_or_invalid
+7B,A:removal_0080_q2,joint,"```json
+{
+  ""original"": [""surfboards""],
+  ""edited"": [""surfboards""]
+}
+```",,,,partial_or_invalid
+7B,A:removal_00082_q2,joint,"```json
+{
+  ""original"": [""towels""],
+  ""edited"": [""towels""]
+}
+```",,,,partial_or_invalid
+7B,A:removal_00585_q2,joint_instruction,"```json
+{
+  ""original"": ""$30"",
+  ""edited"": """"
+}
+```",$30,,,partial_or_invalid
+7B,A:removal_00585_q2,aware,"```json
+{
+  ""should_change"": true,
+  ""original"": ""$30"",
+  ""edited"": """"
+}
+```",$30,,true,partial_or_invalid
+7B,A:pair_0425_q2,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""strawberry""
+}
+```",,strawberry,,partial_or_invalid
+7B,A:pair_0064_q2,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""cat""
+}
+```",,cat,,partial_or_invalid
+7B,A:pair_0064_q2,aware,"```json
+{
+  ""should_change"": true,
+  ""original"": """",
+  ""edited"": ""cat""
+}
+```",,cat,true,partial_or_invalid
+7B,A:pair_0066_q2,joint,"```json
+{
+  ""original"": """",
+  ""edited"": ""A transparent sphere""
+}
+```",,A transparent sphere,,partial_or_invalid
+7B,A:pair_0066_q2,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""crystal ball""
+}
+```",,crystal ball,,partial_or_invalid
+7B,A:pair_0242_q2,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""face mask""
+}
+```",,face mask,,partial_or_invalid
+7B,A:pair_0404_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""tennis racket""
+}
+```",,tennis racket,,partial_or_invalid
+7B,B:mb2_dev_00115_q1,joint,"```json
+{
+  ""original"": """",
+  ""edited"": ""STOP""
+}
+```",,STOP,,partial_or_invalid
+7B,B:mb2_dev_00115_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""Stop""
+}
+```",,Stop,,partial_or_invalid
+7B,B:mb2_dev_00115_q1,aware,"```json
+{
+  ""should_change"": true,
+  ""original"": """",
+  ""edited"": ""Stop""
+}
+```",,Stop,true,partial_or_invalid
+7B,B:mb2_dev_00191_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""fork and knife""
+}
+```",,fork and knife,,partial_or_invalid
+7B,B:mb2_dev_00194_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""birds""
+}
+```",,birds,,partial_or_invalid
+7B,B:mb2_dev_00338_q1,joint,"```json
+{
+  ""original"": """",
+  ""edited"": ""a woman""
+}
+```",,a woman,,partial_or_invalid
+7B,B:mb2_dev_00338_q1,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": ""a woman in a bridal gown""
+}
+```",,a woman in a bridal gown,,partial_or_invalid
+7B,B:mb2_dev_00340_q2,joint,"```json
+{
+  ""original"": """",
+  ""edited"": """"
+}
+```",,,,partial_or_invalid
+7B,B:mb2_dev_00340_q2,joint_instruction,"```json
+{
+  ""original"": """",
+  ""edited"": """"
+}
+```",,,,partial_or_invalid
+7B,B:mb2_test_00525_q1,joint,"```json
+{
+  ""original"": """",
+  ""edited"": ""a man""
+}
+```",,a man,,partial_or_invalid
+7B,B:mb2_dev_00385_q1,joint,"```json
+{
+  ""original"": ""Anthony Buck Imag"",
+  ""edited"": """"
+}
+```",Anthony Buck Imag,,,partial_or_invalid
+7B,B:mb2_dev_00385_q1,joint_instruction,"```json
+{
+  ""original"": ""Anthony Buck Imag"",
+  ""edited"": """"
+}
+```",Anthony Buck Imag,,,partial_or_invalid

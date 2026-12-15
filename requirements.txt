@@ -1,0 +1,9 @@
+transformers==4.51.3
+accelerate==1.6.0
+qwen-vl-utils==0.0.11
+bitsandbytes
+pandas
+numpy
+Pillow
+matplotlib
+tqdm

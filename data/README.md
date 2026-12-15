@@ -1,0 +1,1 @@
+Place EditScope_Balanced_Images.zip and EditScope_Balanced_Images_DATASET2 (1).zip here. The combined CSV is already provided. The two archives are storage containers only, not separate benchmark runs.

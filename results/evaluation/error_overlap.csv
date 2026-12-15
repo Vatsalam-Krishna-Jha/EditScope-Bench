@@ -1,0 +1,8 @@
+condition,both_wrong,only_3B_wrong,only_7B_wrong,both_correct
+E1,206,80,107,607
+E3-A,360,341,65,234
+E3-B,324,347,55,274
+S1,360,511,21,108
+S2,281,71,281,367
+never_change,559,19,16,406
+text_only,667,56,113,164
