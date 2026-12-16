@@ -5,6 +5,9 @@
 Vatsalam Krishna Jha and Kevin Thomas  
 Columbia University | EECS E6694
 
+**Final report:** [EditScope_Bench_Final_Report.pdf](EditScope_Bench_Final_Report.pdf)  
+**Final presentation:** [EditScope_Bench_Final_Presentation.pptx](EditScope_Bench_Final_Presentation.pptx)
+
 ## Overview
 
 EditScope-Bench evaluates whether vision-language models correctly revise answers affected by visual edits while preserving answers that should remain unchanged.
