@@ -32,7 +32,7 @@ A CUDA-enabled GPU is required for model inference.
 
 ## Reproducing the Experiments
 
-Ensure both image ZIP archives are available in `data/` and configure `ROOT` to point to the repository directory.
+The image archives are stored with Git LFS; run `git lfs install` before cloning (GitHub's "Download ZIP" gives only placeholder files). Ensure both image ZIP archives are available in `data/` and configure `ROOT` to point to the repository directory.
 
 Run the notebooks in order:
 
