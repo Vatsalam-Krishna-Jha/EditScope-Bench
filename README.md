@@ -26,7 +26,7 @@ The benchmark contains 200 image pairs and 1,000 questions across four edit cate
 - `data/` — Dataset annotations and image archives.
 - `notebooks/` — Inference, evaluation and analysis.
 - `results/` — Predictions, executed notebooks, metrics and plots.
-- `reference/` — Reference experimental outputs.
+- `reference/` — An earlier run kept for comparison only. All numbers in the paper come from `results/evaluation/`.
 
 A CUDA-enabled GPU is required for model inference.
 
@@ -48,4 +48,4 @@ All predictions, evaluation metrics, statistical analyses and plots are availabl
 
 ## Dataset Attribution
 
-The benchmark is derived from [MagicBrush](https://github.com/OSU-NLP-Group/MagicBrush). Original images remain subject to their respective licensing conditions.
+The benchmark is derived from [MagicBrush](https://github.com/OSU-NLP-Group/MagicBrush). MagicBrush is released under CC BY 4.0; original images remain subject to their respective licensing conditions. Code in this repository is released under the MIT License (see `LICENSE`).
