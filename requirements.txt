@@ -1,7 +1,10 @@
+# Inference was run on an NVIDIA T4 GPU with CUDA 12.4.
+torch==2.6.0
+torchvision==0.21.0
 transformers==4.51.3
 accelerate==1.6.0
 qwen-vl-utils==0.0.11
-bitsandbytes
+bitsandbytes==0.45.5
 pandas
 numpy
 Pillow
